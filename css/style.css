@@ -1,0 +1,150 @@
+html,
+body {
+    height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f2f2 100%;
+    /* color: #dd8810; */
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    background: transparent;
+    padding: 18px 0px;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-family: "Momo Trust Display", sans-serif;
+}
+
+.brand .logo {
+    width: 45px;
+    align-items: center;
+    height: 45px;
+    text-align: center;
+    display: flex;
+    background: #e0841c;
+    color: white;
+    border-radius: 50%;
+    font-size: 700;
+    box-shadow: 0 6px 20px rgba(rgb(42, 41, 41), rgb(42, 46, 42), rgb(36, 36, 38), alpha);
+}
+
+.navlinks {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: #3c1d23;
+    font-family: "Momo Trust Display";
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all.18s ease;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 450px;
+    gap: 30px;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.hero-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 28px;
+    box-shadow: 0 6px 20px rgba(11, 116, 222, 0.08);
+}
+
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: -0.2px;
+    color: #e0841c;
+}
+
+.hero p {
+    color: #6b7280;
+    margin: 0 0 18px;
+    font-family: sans-serif;
+}
+
+.searchbok {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.searchbok input,
+.searchbok select,
+.searchbok button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.searchbok button {
+    background-color: #e0841c;
+    color: white;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 14px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.badge {
+    background: #ff7a59;
+}
